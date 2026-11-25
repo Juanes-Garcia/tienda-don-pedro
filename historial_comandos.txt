@@ -1,0 +1,163 @@
+    1  pwd
+    2  ls
+    3  mkdir
+    4  mkdir VICTOR-MIERCOLES-GITHUB
+    5  cd VICTOR-MIERCOLES-GITHUB
+    6  cd..
+    7  cd...
+    8  cd ..
+    9  cd -
+   10  clear
+   11  ls
+   12  touch README.md
+   13  ls
+   14  mkdir -p PROYECTO
+   15  ls
+   16  touch main.py
+   17  ls
+   18  code .
+   19  echo "primer texto" > README.md
+   20  cat READ.md
+   21  cat README.md
+   22  echo "mi segundo texto" >> README.md
+   23  cat README.md
+   24  ls
+   25  cd PROYECTO/
+   26  ls
+   27  mkdir -p web
+   28  ls
+   29  rm -r web
+   30  ls
+   31  ls -R
+   32  cd ..
+   33  ls -R
+   34  ls - R > estructura.txt
+   35  clear
+   36  cd ..
+   37  mkdir -p domicilios-antioquia
+   38  cd domicilios-antioquia
+   39  touch README.md
+   40  ls
+   41  touch gitignore .docs/
+   42  ls
+   43  touch docs/
+   44  rm -r README.md
+   45  rm -r gitignore
+   46  ls
+   47  touch README.md .gitignore docs/requisitos.md docs/reuniones/2026-10-05.md src/frontend/index.html src/backend/app.py data/clientes.csv
+   48  pwd
+   49  clear
+   50  mkdir -p docs/reuniones src/frontend src/backend data test
+   51  touch README.md .gitignore docs/requisitos.md doscs/reuniones/2026-10-05.md src/frontend/index.html src/backend/app.py data/clientes.csv
+   52  touch docs/reuniones/2026-10-05.md
+   53  echo "# DOMICILIOS ANTIOQUIA" > README.md
+   54  echo "Plataforma para la gestion y entrega de domicilios locales en Itagüí" >> README.md
+   55  cat readme.md
+   56  echo "Desarrollado por Juan Esteban Bedoya"
+   57  cd domicilios-antioquia
+   58  ls
+   59  ls data/
+   60  ls docs/
+   61  ls reuniones/
+   62  cd docs/
+   63  ls
+   64  ls reuniones/
+   65  cd ..
+   66  cd src/
+   67  ls
+   68  ls backend/
+   69  ls frontend/
+   70  cd ..
+   71  ls
+   72  cd data/
+   73  ls
+   74  cd ..
+   75  cat > README.md
+   76  cat README.md
+   77  cd domicilios-antioquia
+   78  ls
+   79  car README.md
+   80  cat README.md
+   81  cat README.md
+   82  cat README.md
+   83  echo "# Domicilios Antioquia" > README.md
+   84  echo "Plataforma para la gestion y entrega de domicilios locales en Itagui." >> README.md
+   85  echo "Desarrollado por: Juan Esteban Bedoya" >> README.md
+   86  echo "id,nombre,barrio,telefono" > data/clientes.csv
+   87  echo "1,Carlos Perez,Centro,3001234567" >> data/clientes.csv
+   88  echo "2,Mariana Rios,San Fernando,3119876543" >> data/clientes.csv
+   89  echo "3,Andres Gomez,Ditaires,3205557788" >> data/clientes.csv
+   90  echo "1. Se utilizara Python para el backend y HTML basico para el frontend." > docs/reuniones/2026-10-05.md
+   91  echo "2. La cobertura inicial del servicio sera exclusivamente en el municipio de Itagui." >> docs/reuniones/2026-10-05.md
+   92  echo "3. La base inicial de datos de clientes se gestionara mediante archivos planos CSV." >> docs/reuniones/2026-10-05.md
+   93  echo "*.log" > .gitignore
+   94  cat README.md
+   95  cat data/
+   96  cat clientes.csv
+   97  cd data/
+   98  cat clientes.csv
+   99  echo "*.log" > .gitignore
+  100  mkdir src/backend/temp
+  101  touch src/backend/temp/prueba.log
+  102  cd ..
+  103  mkdir src/backend/temp
+  104  touch src/backend/temp/prueba.log
+  105  [200~echo "*.log" > .gitignore
+  106  echo "*.log" > .gitignore
+  107  mv docs/requisitos.md docs/requisitos-v1.md
+  108  cp -r docs docs-respaldo
+  109  rm -r src/backend/temp
+  110  ls -la
+  111  ls -Ra > estructura_reto.txt
+  112  history > evidencia_reto.txt
+  113  
+  114  echo 'Arroz 1kg \$4.500' >> productos.txt
+  115  git status
+  116  git add productos.txt
+  117  git commit -m "feat: agrega arroz a los productos"
+  118  echo 'Don Carlos Calle 49' >> clientes.txt
+  119  git add clientes.txt
+  120  git commit -m "feat: agrega cliente Don Carlos"
+  121  clear
+  122  cd CLASE_MIERCOLES_VICTOR
+  123  mkdir tienda-don-pedro
+  124  cd tienda-don-pedro
+  125  git init
+  126  echo 'Leche 1L $4.200' > productos.txt
+  127  git add productos.txt
+  128  git commit -m "feat: commit inicial de la tienda"
+  129  echo 'Arroz 1kg \$4.500' >> productos.txt
+  130  git add productos.txt
+  131  git commit -m "feat: agrega arroz a los productos"
+  132  echo 'Don Carlos Calle 49' >> clientes.txt
+  133  git add clientes.txt
+  134  git commit -m "feat: agrega cliente Don Carlos"
+  135  echo -e "VENTAS DEL DÍA\nDoña Rosa Leche 1L -\$4.200" > ventas.txt
+  136  git add ventas.txt
+  137  git commit -m "feat: agrega registro de ventas"
+  138  code .
+  139  git add productos.txt
+  140  git commit -m "fix: corrige el precio de la leche"
+  141  [200~git add .
+  142  git add .
+  143  git commit -m "refactor: mueve los datos a la carpeta datos"
+  144  git status
+  145  git status
+  146  git add .gitignore
+  147  git commit -m "chore: agrega .gitignore"
+  148  python src/main.py
+  149  git add src/main.py
+  150  git commit -m "feat: agrega script que muestra el inventario"
+  151  python src/main.py
+  152  python src/main.py
+  153  git add src/main.py
+  154  git commit -m "feat: muestra cantidad y valor del inventario"
+  155  python src/main.py
+  156  git add README.md
+  157  git commit -m "docs: README con descripción, productos y estructura"
+  158  git push
+  159  git remote add origin https://github.com/Ju[cite: 13]anes-Garcia/tienda-don-pedro.git
+  160  git remote add origin https://github.com/Juanes-Garcia/tienda-don-pedro.git
+  161  git branch -M master
+  162  git push -u origin master
+  163  history > historial_comandos.txt
