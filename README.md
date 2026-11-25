@@ -21,5 +21,10 @@ tienda-don-pedro/
 ├── .gitignore
 └── README.md
 
+## Domicilios
+
+- Horario: lunes a sábado, de 8:00 a.m. a 7:00 p.m.
+- Barrio que cubrimos: San Antonio y alrededores
+
 ## Autor
 **Juanes García**
